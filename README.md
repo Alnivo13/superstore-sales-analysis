@@ -122,7 +122,8 @@
 <img width="1438" height="793" alt="02_Sales_Analysis" src="https://github.com/user-attachments/assets/0d9bd9ec-1925-42ea-926b-af741bf4ce1d" />
 <img width="1441" height="811" alt="03_Profitability_Analysis" src="https://github.com/user-attachments/assets/0a2b4dbf-697e-48ff-bb2d-60d2a3b4a649" />
 <img width="1278" height="716" alt="05_Customer_Analysis" src="https://github.com/user-attachments/assets/f6e9c1b2-9e96-4732-b2ff-d60a3ad5c9a4" />
-<img width="1278" height="716" alt="05_Customer_Analysis" src="https://github.com/user-attachments/assets/30086d07-8d99-4646-8bfc-551a3a05ce0a" />
+<img width="1278" height="717" alt="04_Customer_Pareto_Analysis" src="https://github.com/user-attachments/assets/a506ed6b-f31a-48c6-8526-4e7218129064" />
+
 
 
 
